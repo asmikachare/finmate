@@ -1,0 +1,22 @@
+# Java / Maven
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+!**/src/main/**/*.jar
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+
+# Root-level Next.js (legacy)
+node_modules/
+.next/
+out/
+
+# OS
+.DS_Store
+*.env
+.env.local
